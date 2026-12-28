@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_smart-defrag-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Smart Defrag 2026 is IObit's disk defragmenter for Windows, tracked here at version 12.1.0.619. The main window lists every drive with its file system, capacity and free space, and the tabs along the top split the work into Disk Defrag, Boot Time Defrag, Game Optimize and Action Center. A scan produces a block map of the volume with the fragmentation rate, and the optimization pass rearranges files and consolidates free space; Auto Defrag can keep doing that in the background on a schedule.
@@ -22,7 +22,7 @@ The 12.x line keeps the same layout while adding disk health readings, disk clea
 ![Smart Defrag 2026 disk analysis view with the block map and fragmentation rate](screenshots/smartdefrag_2026_analyze.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_smart-defrag-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## What's inside
@@ -125,7 +125,7 @@ Windows 7 SP1 or later, a 1 GHz processor, 512 MB of RAM, about 100 MB of disk s
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_smart-defrag-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## License
